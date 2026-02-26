@@ -1,0 +1,33 @@
+print('5 year Insurance Commission Calculation')
+amount = 100000
+agent_com = 0
+unit_m_com = 0
+branch_h_com = 0
+
+# year 1
+agent_com = agent_com + amount*0.25
+unit_m_com = unit_m_com + amount*0.15
+branch_h_com = branch_h_com + amount*0.1
+
+#year 2
+agent_com = agent_com + amount*0.08
+unit_m_com = unit_m_com + amount*0.05
+branch_h_com = branch_h_com + amount*0.02
+
+#year 3
+agent_com = agent_com + amount*0.05
+unit_m_com = unit_m_com + amount*0.04
+branch_h_com = branch_h_com + amount*0.01
+
+#year 4
+agent_com = agent_com + amount*0.03
+unit_m_com = unit_m_com + amount*0.02
+
+#year 5
+agent_com = agent_com + amount*0.02
+unit_m_com = unit_m_com + amount*0.01
+
+print(f'5 years commission breakdown:')
+print(f'Agent: {agent_com}')
+print(f'Unit manager: {unit_m_com}')
+print(f'Branch Head: {branch_h_com}')
