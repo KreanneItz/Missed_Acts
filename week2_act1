@@ -1,0 +1,29 @@
+print ('Activity: Lists within a List')
+names_payment = [
+    ['John', 6700],
+    ['Jane', 7200],
+    ['Doe', 5600],
+    ['Alice', 8100],
+    ['Bob', 4500],
+    ['Eve', 9000],
+    ['Charlie', 6200],
+    ['Dave', 7300],
+    ['Faythe', 4800],
+    ['Grace', 5900]
+]
+sum = 0
+for mem in names_payment:
+    sum = sum + mem[1]
+ave = sum / len(names_payment)
+manager = sum * 0.17
+unit_head = sum * 0.10
+staff = sum * 0.05
+company = sum - (manager + unit_head + staff)
+print(f'sum: {sum}')
+print(f'average: {ave}')
+print(f'manager: {manager}')
+print(f'unit head: {unit_head}')
+print(f'company: {company}')
+for mem in names_payment:
+    staff_portion = mem[1] * 0.05
+    print(f'{mem[0]} {staff_portion}')  
